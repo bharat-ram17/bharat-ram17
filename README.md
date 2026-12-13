@@ -92,7 +92,7 @@ I am currently seeking an **entry-level Data Analyst opportunity** where I can a
 
 <img src="https://img.shields.io/badge/Microsoft%20Excel-Advanced-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel">
 &nbsp;
-<img src="https://img.shields.io/badge/Power%20BI-Advanced-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+<img src="https://img.shields.io/badge/Power%20BI-Intermediate-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
 &nbsp;
 <img src="https://img.shields.io/badge/MySQL-Intermediate-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 

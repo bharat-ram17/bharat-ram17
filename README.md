@@ -75,6 +75,7 @@ I am currently seeking an **entry-level Data Analyst opportunity** where I can a
 | | |
 |---|---|
 | 📊 **Featured Project** | [Horizon Stores Excel Dashboard](https://github.com/bharat-ram17/horizon-stores-excel-dashboard) |
+| 📱 **Power BI Project** | [Mobile Sales Analysis Dashboard](https://github.com/bharat-ram17/mobile-sales-powerbi-dashboard) |
 | 🧰 **Primary Tools** | Excel • SQL • Power BI • Python |
 | 🎯 **Focus** | Data Analysis • Visualization • Business Insights |
 | 🔗 **LinkedIn** | [Connect with me](https://www.linkedin.com/in/bharat-ram-54b936390) |
@@ -123,7 +124,7 @@ I am currently seeking an **entry-level Data Analyst opportunity** where I can a
 
 ---
 
-# 📊 Featured Project
+# 📊 Featured Projects
 
 ## Horizon Stores — Sales Performance Dashboard
 
@@ -210,6 +211,100 @@ The project was designed around a practical business scenario where management n
 <br>
 
 **[Open the complete project repository →](https://github.com/bharat-ram17/horizon-stores-excel-dashboard)**
+
+</details>
+
+---
+
+## Mobile Sales Analysis Dashboard
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+### Interactive Power BI Dashboard
+
+A 6-page interactive dashboard that answers 10 business questions on mobile phone sales, pricing, discounts, customer preferences, ratings and brand competition.
+
+The project combines **DAX measures, calculated columns, slicers and an Insights page** with a direct answer to every business question.
+
+### Analysis Areas
+
+- Sales Performance
+- Pricing & Discounts
+- Customer Preferences
+- Customer Feedback
+- Market Trends
+- Insights
+
+### Tools
+
+**Power BI**  
+DAX • Slicers • Top N Filters • Calculated Columns
+
+<br>
+
+<a href="https://github.com/bharat-ram17/mobile-sales-powerbi-dashboard">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+</a>
+
+</td>
+
+<td width="35%" valign="top">
+
+### Project Highlights
+
+**430 Listings**  
+5 Brands
+
+**10 Business Questions**  
+All answered on the Insights page
+
+**6 Dashboard Pages**  
+Sales → Insights
+
+**Interactive Controls**  
+Brand • Model • Processor • ROM
+
+</td>
+</tr>
+</table>
+
+---
+
+<details>
+<summary><b>🔎 Explore the Mobile Sales project</b></summary>
+
+<br>
+
+The project was designed around a practical business scenario where an e-commerce company wants to improve its mobile phone offering, pricing and marketing.
+
+### Key Business Questions
+
+- Which brands and models generate the most sales?
+- Do higher discounts lead to more sales?
+- Which RAM size and battery range do customers buy most?
+- Which brand has the best ratings and the most reviews?
+- How do Apple, Samsung, Xiaomi and Others compare on sales, rating and price?
+
+### Key Findings
+
+- Realme leads total sales and iPhone XR is the top-selling model
+- Discounts have only a weak link to sales
+- 6 GB is the most popular RAM size
+- Apple has the highest rating and the highest average price
+- Budget phones make up about 67% of units sold
+
+### Project Deliverables
+
+- Power BI dashboard file (.pbix) and PDF
+- 6 report pages with slicers and filters
+- Insights page answering all 10 questions
+- Dataset and screenshots
+
+<br>
+
+**[Open the complete project repository →](https://github.com/bharat-ram17/mobile-sales-powerbi-dashboard)**
 
 </details>
 
